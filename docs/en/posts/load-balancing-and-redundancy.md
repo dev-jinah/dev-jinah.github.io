@@ -53,7 +53,7 @@ The load balancer should use readiness. Be careful about including the database 
 
 - **Sessions:** if logins are kept in memory, users are logged out when they reach the other server. Store sessions somewhere shared, such as Redis.
 - **Files:** an upload must not exist on only one server. Use object storage.
-- **Scheduled jobs:** the same batch runs twice. Use a lock so that only one server runs it. I wrote about that in [Distributed locks with Redisson](./redisson-distributed-lock).
+- **Scheduled jobs:** the same batch runs twice. Use a lock so that only one server runs it. I wrote about that in [Running a scheduled job once across several servers](./scheduled-jobs-on-many-servers).
 - **Capacity:** if both servers run at 70%, one of them cannot carry the full load alone.
 
 People miss the last one most often. Having two servers is not the goal. Being able to live with one is.
