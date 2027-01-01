@@ -13,8 +13,8 @@ const en = computed(() => lang.value.startsWith('en'))
 const base = computed(() => (en.value ? '/en' : ''))
 const chosen = computed(() => picks.map((s) => data.find((p) => p.url === `${base.value}/posts/${s}`)).filter(Boolean))
 const t = computed(() => en.value
-  ? { h: 'Jinah Han, full-stack engineer', p: 'I build and run batch, messaging and settlement systems with Java and Vue.js, from the screen to the database. Here I take ten years of scattered notes, mend them one piece at a time, and sew them together.', read: 'Read the posts', about: 'About me', first: 'Start here', all: 'See all posts' }
-  : { h: '풀스택 개발자 한진아입니다', p: 'Java와 Vue.js로 배치, 메시지 발송, 정산 시스템을 화면부터 DB까지 만들고 운영해 왔습니다. 10년 동안 여러 곳에 흩어 둔 기록을 한 조각씩 고쳐 여기에 잇습니다.', read: '글 읽기', about: '소개', first: '먼저 읽어 볼 글', all: '글 전체 보기' })
+  ? { h: 'Jinah Han, full-\u2060stack engineer', p: 'Since 2017 I have designed, built and run services with Java and Vue.js. I have worked on batch, messaging and settlement systems, from the screen to the database. Here I write about how I tracked down problems, how I solved them, and why I chose each solution.', read: 'Read the posts', about: 'About me', first: 'Start here', all: 'See all posts' }
+  : { h: '풀스택 개발자 한진아입니다', p: '2017년부터 Java와 Vue.js로 서비스를 설계하고 개발하고 운영해 왔습니다. 배치, 메시지 발송, 정산 시스템을 화면부터 DB까지 만들었습니다. 이 블로그에는 문제의 원인을 찾아 해결한 과정과 그 방법을 고른 이유를 씁니다.', read: '글 읽기', about: '소개', first: '먼저 읽어 볼 글', all: '글 전체 보기' })
 </script>
 
 <template>
