@@ -29,7 +29,7 @@ export default defineConfig({
   locales: {
     root: {
       label: '한국어', lang: 'ko-KR',
-      description: 'Java 백엔드 개발자 한진아의 기술 블로그',
+      description: '풀스택 개발자 한진아의 기술 블로그',
       themeConfig: {
         nav: nav(false),
         outline: { label: '이 글의 목차', level: [2, 3] },
@@ -39,7 +39,7 @@ export default defineConfig({
     },
     en: {
       label: 'English', lang: 'en-US',
-      description: 'Engineering notes by Jinah Han, backend-focused full-stack engineer',
+      description: 'Engineering notes by Jinah Han, full-stack engineer',
       themeConfig: { nav: nav(true), outline: { label: 'On this page', level: [2, 3] }, docFooter: { prev: false, next: false } }
     }
   },

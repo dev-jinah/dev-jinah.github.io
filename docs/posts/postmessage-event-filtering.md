@@ -4,7 +4,6 @@ description: "모든 message 이벤트를 결제 응답으로 처리하던 코�
 category: frontend
 date: 2026-04-09
 featured: true
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%ED%96%88%EB%8A%94%EB%8D%B0-%EB%AF%B8%ED%99%95%EC%9D%B8-%EC%98%A4%EB%A5%98-%EB%9C%A8%EB%8A%94-%EC%9D%B4%EC%9C%A0"]
 ---
 

@@ -4,7 +4,6 @@ description: "브라우저에서는 멀쩡한 GIF를 ImageIO가 읽지 못한 �
 category: java-spring
 date: 2026-04-15
 featured: true
-koOnly: true
 origin: ["https://velog.io/@jahappy/Java-Code-buffer-limit-reached-%EC%97%90%EB%9F%AC-%EA%B9%A8%EC%A7%84-GIF-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC0x3B-%EB%B3%B5%EA%B5%AC%EB%A1%9C-%EB%B0%B0%EC%B9%98-%EB%A1%A4%EB%B0%B1-%EB%B0%A9%EC%A7%80%ED%95%98%EA%B8%B0"]
 ---
 

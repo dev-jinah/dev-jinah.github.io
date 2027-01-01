@@ -4,7 +4,6 @@ description: "반복문 조건의 등호 하나가 외부 API와 내부 이력�
 category: batch-messaging
 date: 2026-07-30
 featured: true
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EB%B0%B0%EC%B9%98-%EC%B2%98%EB%A6%AC%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%B9%88-API-%EC%9A%94%EC%B2%AD%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%ED%95%A9%EC%84%B1-%EB%AC%B8%EC%A0%9C"]
 ---
 

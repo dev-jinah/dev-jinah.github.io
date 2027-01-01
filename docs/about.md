@@ -4,7 +4,7 @@ aside: false
 ---
 # 소개
 
-2017년 4월부터 개발을 해 온 Java 백엔드 개발자 한진아입니다. Java와 Spring Boot, MyBatis, MariaDB를 주로 쓰고, 화면이 필요하면 Vue.js로 직접 만듭니다.
+2017년 4월부터 개발을 해 온 풀스택 개발자 한진아입니다. 서버는 Java와 Spring Boot, MyBatis, MariaDB로, 화면은 Vue.js로 만듭니다.
 
 배치와 메시지 발송, 정산처럼 한 번 틀리면 되돌리기 어려운 시스템을 맡아 왔습니다. 그래서 이 블로그에는 장애를 겪고 고친 이야기가 많습니다.
 

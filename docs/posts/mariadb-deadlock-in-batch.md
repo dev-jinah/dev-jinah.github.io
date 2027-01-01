@@ -4,7 +4,6 @@ description: "INSERT ... SELECT 중 난 데드락을 분석하고 재시도, 트
 category: database
 date: 2026-07-25
 featured: true
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EB%B0%B0%EC%B9%98-%EC%B2%98%EB%A6%AC-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%9C-MariaDB-Deadlock-%EB%B6%84%EC%84%9D%EA%B3%BC-%EA%B0%9C%EC%84%A0-%EB%B0%A9%EB%B2%95"]
 ---
 

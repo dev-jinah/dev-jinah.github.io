@@ -4,7 +4,6 @@ description: "먼저 차감하고 나중에 정산하는 구조에서 상태값,
 category: batch-messaging
 date: 2026-07-27
 featured: true
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%84%A0%EC%B0%A8%EA%B0%90%EC%82%AC%ED%9B%84%EC%A0%95%EC%82%B0-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84-%EB%B6%84%EC%84%9D%ED%95%98%EB%A9%B0-%ED%99%95%EC%9D%B8%ED%95%9C-%EC%84%A4%EA%B3%84-%ED%8F%AC%EC%9D%B8%ED%8A%B8"]
 ---
 
