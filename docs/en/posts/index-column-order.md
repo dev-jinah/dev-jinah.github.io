@@ -2,7 +2,9 @@
 title: "Which column goes first in a composite index?"
 description: "\"Put the most varied column first\" is only half right. Start from the conditions in your queries. Also, why pages repeat rows."
 category: database
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 A table stores product attributes as names and values. Finding red products is slow, so you want an index. Should it be `(name, value)` or `(value, name)`?

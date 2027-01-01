@@ -2,7 +2,9 @@
 title: "I renewed the certificate. Why does it say expired?"
 description: "The certificate you stored may not be the one being served. How to check from outside, and how not to miss a failed rollout."
 category: infra
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 The admin page says the certificate is good for three months. The browser says it has expired. Neither is lying. They are looking at different things.

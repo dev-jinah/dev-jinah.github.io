@@ -2,7 +2,9 @@
 title: "You gave the container more memory, but the Java heap did not grow"
 description: "Without a heap setting, Java uses only a quarter of the container's memory. How to set the heap and the limit together."
 category: infra
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 You gave the container 2 GB, and the application still fails with `OutOfMemoryError`. Monitoring shows that less than half of the container's memory is in use. If you never set the heap size, this is expected.

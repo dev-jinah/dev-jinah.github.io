@@ -2,7 +2,9 @@
 title: "아홉 시간 일찍 만료되는 쿠폰: 만료 시간과 시간대"
 description: "DB에는 UTC, 비교는 한국 시간. LocalDateTime이 만드는 조용한 버그를 Instant와 Clock으로 막는다."
 category: java-spring
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 만료 시간이 되면 처리하는 코드는 짧고 당연해 보인다.

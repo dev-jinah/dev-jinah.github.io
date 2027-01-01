@@ -2,7 +2,9 @@
 title: "분명히 있는 로그인데 검색되지 않을 때: term과 match"
 description: "Elasticsearch는 저장할 때 글자를 바꾼다. term과 match의 차이를 이해하고 로그 검색 쿼리를 제대로 쓰는 방법."
 category: database
-date: 2027-01-01
+date: 2022-07-01
+updated: 2027-01-01
+period: half
 ---
 
 로그에 `Order API`가 분명히 있다. 그런데 `term`으로 `Order API`를 찾으면 한 건도 나오지 않는다. SQL의 `=`처럼 생각하면 이해되지 않는 결과다.

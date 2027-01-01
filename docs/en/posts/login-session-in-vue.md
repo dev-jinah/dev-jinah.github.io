@@ -2,7 +2,9 @@
 title: "Why do users get thrown back to the login page?"
 description: "Sending every error to the login page loses people's work. Handling 401, 403 and 504 separately with Vue and axios."
 category: frontend
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 You write a long post and press save. The login page appears. You log in again, and your text is gone. The session had not even ended. The server was just slow for a moment, and the code sends every error to the login page.

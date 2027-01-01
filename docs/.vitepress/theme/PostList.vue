@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { useData, withBase } from 'vitepress'
 import { data } from './posts.data.mjs'
 import { categories, nameOf } from './categories.mjs'
+import { when } from './when.mjs'
 const props = defineProps({ filter: Boolean, limit: Number })
 const { lang } = useData()
 const en = computed(() => lang.value.startsWith('en'))
@@ -25,7 +26,7 @@ const list = computed(() => {
         <span class="cat">{{ nameOf(p.category, en) }}</span>
         <strong>{{ p.title }}</strong>
         <span class="desc">{{ p.description }}</span>
-        <span class="when">{{ p.date }}<template v-if="p.updated">, {{ en ? 'updated' : '보강' }} {{ p.updated }}</template></span>
+        <span class="when">{{ when(p.date, p.half, en) }}<template v-if="p.updated">, {{ en ? 'updated' : '보강' }} {{ p.updated }}</template></span>
       </a>
     </li>
   </ul>

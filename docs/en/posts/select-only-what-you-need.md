@@ -2,7 +2,9 @@
 title: "When a list page keeps getting slower: read only the columns you need"
 description: "A few hundred rows, yet a slow response. Three queries that read too much, and how to fix them."
 category: database
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 The page was fast at first and slowed down as data grew. There is an index, and there are not that many rows. In that case, look at **how large each row is**, not only how many there are.

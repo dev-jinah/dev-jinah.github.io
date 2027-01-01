@@ -2,7 +2,9 @@
 title: "Heap slowly filling up? Check Hibernate's query plan cache"
 description: "It looks like a memory leak, but it may be a cache. Why every new IN clause size adds a query plan, and how to stop it."
 category: java-spring
-date: 2027-01-01
+date: 2023-01-01
+updated: 2027-01-01
+period: half
 ---
 
 The server is fine after a restart, but a few days later the heap is full. You look for code that keeps collecting objects and find nothing. One place to check is Hibernate's query plan cache.

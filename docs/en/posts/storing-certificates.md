@@ -2,7 +2,9 @@
 title: "What to decide before storing certificates in a database"
 description: "A serial number is not a number, and a name is not unique. Things to check when you design the table."
 category: security
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 Files are fine for a handful of certificates. Once there are many, you want to see every expiry date in one place, and the details move to a database. If you choose column types too quickly, you will be converting all of that data later.

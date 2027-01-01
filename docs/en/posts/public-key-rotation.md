@@ -2,7 +2,9 @@
 title: "Getting ready for the day a signing key changes"
 description: "How to keep logins working when the other side rotates its keys: fetch, compare, and survive a failed download."
 category: security
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 To check a token signed by another system, you need its public key. Copying the key into a config file works well, until the day they change it.

@@ -2,7 +2,9 @@
 title: "Searching for % returns everything"
 description: "Two places to check when special characters break a search: encoding in the URL, and wildcards in LIKE."
 category: database
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 Type `%` in the search box and every product appears. Type `&` and the rest of the keyword disappears. They look alike, but the causes are different. Follow the value along its path.

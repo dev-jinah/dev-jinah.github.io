@@ -2,7 +2,9 @@
 title: "Before you take a heap dump in production"
 description: "The application freezes while the dump is written. How to drain traffic, take the dump and bring the server back."
 category: java-spring
-date: 2027-01-01
+date: 2023-01-01
+updated: 2027-01-01
+period: half
 ---
 
 A restart makes a memory problem go away, along with the evidence. You want a heap dump first. But if you just type the command on a live server, you may cause a new incident.

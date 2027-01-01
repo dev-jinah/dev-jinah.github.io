@@ -2,7 +2,9 @@
 title: "Hitting the limit when you read many keys from etcd"
 description: "Fetching everything under a prefix works until the data grows. Read in pages, watch for changes, and store less."
 category: database
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 Suppose you keep a list of devices in etcd and read every key that starts with `/devices/`. With a hundred devices, all is well. With ten thousand, the response is too large and you get an exception. The code has not changed. The data has simply passed a limit.

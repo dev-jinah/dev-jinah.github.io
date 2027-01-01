@@ -2,7 +2,9 @@
 title: "Design a history table for the day you delete from it"
 description: "History only grows. How to remove old data at once with MariaDB partitions and keep queries fast."
 category: database
-date: 2027-01-01
+date: 2022-07-01
+updated: 2027-01-01
+period: half
 ---
 
 A table that records who changed what is easy to create. The trouble comes years later, when it is the largest one you have. A `DELETE` of old rows takes hours, and the disk space does not come back.

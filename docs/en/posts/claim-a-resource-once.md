@@ -2,7 +2,9 @@
 title: "Stopping several servers from choosing the same locker"
 description: "A conditional UPDATE solves the race when you hand out free resources. Also, why a stored count drifts from reality."
 category: database
-date: 2027-01-01
+date: 2023-01-01
+updated: 2027-01-01
+period: half
 ---
 
 Suppose every new member gets a free locker. The code is simple: find a free one, assign it, save. With several servers, that order breaks.

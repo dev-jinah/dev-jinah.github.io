@@ -2,7 +2,9 @@
 title: "Who returned that 404? The proxy or the application"
 description: "When a request passes through several servers, first find out who answered. One line in the Nginx log, and a story about invisible characters."
 category: infra
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 The address definitely exists, but you get a 404. The application log shows no sign of the request. In that case, the application did not send it.

@@ -2,7 +2,9 @@
 title: "Updating a million rows without stopping the service"
 description: "Why one big UPDATE is a bad idea, a script that commits in batches, and how to rehearse, check and undo it."
 category: database
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 You add a grade column to the member table, and a million existing members need a default. In SQL that is one line, and that line can stop your service.

@@ -2,7 +2,9 @@
 title: "Why is my response header sent twice? addHeader and setHeader"
 description: "A request ID header appeared twice, but only on errors. Following the reason leads to a better filter."
 category: java-spring
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 If every request has its own ID, you can follow it through the logs of several servers. But sometimes the response looks like this.

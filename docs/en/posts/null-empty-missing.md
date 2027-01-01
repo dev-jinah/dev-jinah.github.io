@@ -2,7 +2,9 @@
 title: "Null, empty and missing are not the same"
 description: "If you do not decide how your API says \"no value\", each side will guess. Rules for reading, updating and errors."
 category: java-spring
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 When someone integrates with your API, they ask, "If there is no value, do I get an empty string, or is the field missing?" If the documentation does not say, they will guess.

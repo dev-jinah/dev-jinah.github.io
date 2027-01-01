@@ -2,7 +2,9 @@
 title: "The coupon that expired nine hours early"
 description: "UTC in the database, Korean time in the comparison. How LocalDateTime hides the bug, and how Instant and Clock prevent it."
 category: java-spring
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 Code that checks an expiry time is short and looks obvious.

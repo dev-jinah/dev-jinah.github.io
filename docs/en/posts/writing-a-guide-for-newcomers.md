@@ -2,7 +2,9 @@
 title: "Why guides written by the developer are hard to use"
 description: "The gap between what you know and what the reader does not. Four questions to answer for every field on an admin page."
 category: retrospective
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 After building an admin page, you have to write the guide. You take a screenshot of each menu and describe the fields. It feels complete, but the questions keep coming, because the guide only says what people can already see.

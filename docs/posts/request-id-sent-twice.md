@@ -2,7 +2,9 @@
 title: "응답 헤더가 두 번 나온다: addHeader와 setHeader"
 description: "요청 ID를 붙였더니 오류 응답에서만 헤더가 두 개였다. 이유를 따라가며 요청 ID를 다루는 필터를 완성한다."
 category: java-spring
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 요청마다 고유한 ID를 붙이면 여러 서버의 로그를 하나로 이어 볼 수 있다. 그런데 이런 응답이 나올 때가 있다.

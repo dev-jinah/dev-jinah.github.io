@@ -2,7 +2,9 @@
 title: "What if a select box has ten thousand options?"
 description: "Search for options instead of loading them all when a form opens. Also late responses, Korean input and the Enter key."
 category: frontend
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 Opening a product to edit it takes several seconds. The product arrives quickly, but the page also loads ten thousand brands to fill a select box. There were probably thirty when it was built.

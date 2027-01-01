@@ -2,7 +2,9 @@
 title: "Your API response needs a maximum size"
 description: "Responses grow with the data. Set a limit, work backwards to the input rules, and never throw away what the user typed."
 category: java-spring
-date: 2027-01-01
+date: 2024-01-01
+updated: 2027-01-01
+period: half
 ---
 
 A response that was 2 KB at launch is 2 MB a few years later, because nobody decided how large it could be. People added one tag and one address at a time. Then one day a proxy or cache in the middle refuses it.

@@ -2,7 +2,9 @@
 title: "Changing one column takes several deployments"
 description: "While servers are replaced one by one, old and new code run together. Expand, migrate, contract, and write a plan others can follow."
 category: infra
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 You want to rename the `nickname` column to `display_name`. Renaming it in the database and deploying new code sounds enough. But for a few minutes in between, errors pour in. Servers still running the old code are looking for a column that is gone.

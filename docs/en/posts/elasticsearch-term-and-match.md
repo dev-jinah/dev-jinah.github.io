@@ -2,7 +2,9 @@
 title: "The log is there, but search cannot find it: term and match"
 description: "Elasticsearch changes text when it stores it. Understanding term and match, and writing better log queries."
 category: database
-date: 2027-01-01
+date: 2022-07-01
+updated: 2027-01-01
+period: half
 ---
 
 The logs clearly contain `Order API`. Yet a `term` query for `Order API` finds nothing. If you think of it as `=` in SQL, the result makes no sense.

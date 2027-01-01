@@ -2,7 +2,9 @@
 title: "It said \"saved\", but the old value came back"
 description: "When two APIs change the same row at once, one change can vanish. Why JPA's default UPDATE makes it likely, and how @Version stops it."
 category: java-spring
-date: 2027-01-01
+date: 2023-07-01
+updated: 2027-01-01
+period: half
 ---
 
 One person renames a product while another changes its price. Both see a success message. Then the name goes back to what it was.
