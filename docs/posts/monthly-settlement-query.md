@@ -3,7 +3,6 @@ title: "월별 대행사 정산 리포트 조회 쿼리 설계 기록"
 description: "정산 쿼리는 업무 기준을 코드로 적는 일이었다. 수량과 금액을 나눠 계산한 과정."
 category: database
 date: 2026-02-05
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%9B%94%EB%B3%84-%EB%8C%80%ED%96%89%EC%82%AC-%EC%A0%95%EC%82%B0-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%EC%84%A4%EA%B3%84-%EA%B8%B0%EB%A1%9D"]
 ---
 

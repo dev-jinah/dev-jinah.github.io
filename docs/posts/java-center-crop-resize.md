@@ -3,7 +3,6 @@ title: "이미지 왜곡 없는 리사이징: Center Crop과 비율 대응"
 description: "Graphics2D로 원본 비율을 지키며 가운데를 잘라 목표 크기에 맞추는 유틸리티."
 category: java-spring
 date: 2026-01-22
-koOnly: true
 origin: ["https://velog.io/@jahappy/Java-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%99%9C%EA%B3%A1-%EC%97%86%EB%8A%94-%EC%A0%95%EA%B5%90%ED%95%9C-%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95-Center-Crop%EA%B3%BC-%EB%B9%84%EC%9C%A8-%EB%8C%80%EC%9D%91-%EC%A0%84%EB%9E%B5"]
 ---
 

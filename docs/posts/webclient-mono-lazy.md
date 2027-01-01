@@ -3,7 +3,6 @@ title: "WebClient 요청이 사라졌다면: Mono는 구독해야 실행된다"
 description: "코드는 맞는데 HTTP 요청이 나가지 않을 때 확인할 구독 체인."
 category: java-spring
 date: 2026-02-13
-koOnly: true
 origin: ["https://velog.io/@jahappy/Spring-WebFlux-WebClient-%EC%9A%94%EC%B2%AD%EC%9D%B4-%EC%A6%9D%EB%B0%9C%ED%96%88%EB%8B%A4%EB%A9%B4-Mono%EC%9D%98-Lazy-%ED%8A%B9%EC%84%B1"]
 ---
 

@@ -3,7 +3,6 @@ title: "WebP를 JPG로 변환하면 검은 화면이 생기는 이유"
 description: "여러 프레임으로 된 WebP를 한 장만 읽었을 때 생기는 문제와 프레임 합성 전략."
 category: java-spring
 date: 2026-04-08
-koOnly: true
 origin: ["https://velog.io/@jahappy/WebP-JPG-%EB%B3%80%ED%99%98%ED%96%88%EB%8A%94%EB%8D%B0-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B9%A8%EC%A7%80%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EB%82%B4%EA%B0%80-%ED%95%B4%EA%B2%B0%ED%95%9C-%EB%B0%A9%EB%B2%95-dekstk91"]
 ---
 

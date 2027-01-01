@@ -3,7 +3,6 @@ title: "URL 이중 인코딩 이슈 해결"
 description: "이미 인코딩된 URL을 다시 인코딩해 파라미터가 깨진 문제와 경우를 나눠 처리한 방법."
 category: java-spring
 date: 2026-01-13
-koOnly: true
 origin: ["https://it1jina.tistory.com/286"]
 ---
 

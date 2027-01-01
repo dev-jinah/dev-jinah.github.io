@@ -3,7 +3,6 @@ title: "SQL 중복 발송 방지: NOW와 CURDATE의 차이"
 description: "1일 제한을 걸었는데 다음 날 다시 발송된 이유. 24시간과 하루는 다르다."
 category: database
 date: 2026-04-03
-koOnly: true
 origin: ["https://velog.io/@jahappy/SQL-%EC%A4%91%EB%B3%B5%EB%B0%9C%EC%86%A1-%EB%B0%A9%EC%A7%80-%EB%B0%A9%EB%B2%95-NOW-vs-CURDATE-%EC%B0%A8%EC%9D%B4"]
 ---
 

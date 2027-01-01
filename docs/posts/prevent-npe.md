@@ -3,7 +3,6 @@ title: "NullPointerException을 방지하는 5가지 방법"
 description: "리터럴 비교부터 Objects, Optional, 패턴 매칭까지."
 category: java-spring
 date: 2026-01-19
-koOnly: true
 origin: ["https://velog.io/@jahappy/NullPointerExceptionNPE%EC%9D%84-%EB%B0%A9%EC%A7%80%ED%95%98%EB%8A%94-5%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95"]
 ---
 

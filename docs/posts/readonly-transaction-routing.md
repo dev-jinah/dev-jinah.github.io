@@ -3,7 +3,6 @@ title: "멀쩡하던 API가 갑자기 500 에러를 낸 이유"
 description: "DB 이중화 뒤 readOnly가 빠진 조회가 Master로 몰려 커넥션 풀이 고갈된 사례."
 category: database
 date: 2026-01-30
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%A0%95%EC%83%81-%EB%8F%99%EC%9E%91%ED%95%98%EB%8D%98-API%EA%B0%80-%EA%B0%91%EC%9E%90%EA%B8%B0-500-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0"]
 ---
 

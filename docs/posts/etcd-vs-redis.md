@@ -3,7 +3,6 @@ title: "분산 저장소 선택 가이드: etcd와 Redis"
 description: "일관성이 먼저인지 속도가 먼저인지에 따라 고르는 기준."
 category: infra
 date: 2026-01-20
-koOnly: true
 origin: ["https://velog.io/@jahappy/Backend-%EB%B6%84%EC%82%B0-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%84%A0%ED%83%9D-%EA%B0%80%EC%9D%B4%EB%93%9C-etcd-vs-Redis-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9D%BC%EA%B4%80%EC%84%B1-%EC%82%AC%EC%9D%B4%EC%9D%98-%EC%84%A0%ED%83%9D"]
 ---
 

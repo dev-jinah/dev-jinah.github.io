@@ -3,7 +3,6 @@ title: "메시지 이름 깨짐(인코딩) 이슈 분석과 확인 방법"
 description: "암호화된 발송 데이터에서 깨진 이름만 골라 영향 범위를 좁혀 간 과정."
 category: batch-messaging
 date: 2026-03-27
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%9D%B4%EB%A6%84-%EA%B9%A8%EC%A7%90%EC%9D%B8%EC%BD%94%EB%94%A9-%EC%9D%B4%EC%8A%88-%EB%B6%84%EC%84%9D-%EB%B0%8F-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95"]
 ---
 

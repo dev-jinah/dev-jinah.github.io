@@ -3,7 +3,6 @@ title: "Nginx 운영 가이드: restart와 reload의 차이"
 description: "운영 중인 Nginx 설정을 끊김 없이 반영하는 순서."
 category: infra
 date: 2026-02-02
-koOnly: true
 origin: ["https://velog.io/@jahappy/Nginx-%EC%9A%B4%EC%98%81-%EA%B0%80%EC%9D%B4%EB%93%9C-restart%EC%99%80-reload%EC%9D%98-%EA%B2%B0%EC%A0%95%EC%A0%81-%EC%B0%A8%EC%9D%B4"]
 ---
 

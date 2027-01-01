@@ -3,7 +3,6 @@ title: "운영의 눈이 되어 주는 로그: Log4j 활용법"
 description: "어떤 경로로, 어떤 레벨로, 어떤 문맥을 담아 남길지 정리했다."
 category: java-spring
 date: 2026-01-18
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%9A%B4%EC%98%81%EC%9D%98-%EB%88%88%EC%9D%B4-%EB%90%98%EC%96%B4%EC%A3%BC%EB%8A%94-%EB%A1%9C%EA%B7%B8-Log4j-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%99%9C%EC%9A%A9%EB%B2%95"]
 ---
 

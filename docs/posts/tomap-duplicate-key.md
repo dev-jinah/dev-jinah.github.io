@@ -3,7 +3,6 @@ title: "Collectors.toMap()에서 Duplicate key 예외가 나는 이유와 해결
 description: "중복이 정상인지 이상인지에 따라 merge, 실패, groupingBy 가운데 고르는 기준."
 category: java-spring
 date: 2026-01-26
-koOnly: true
 origin: ["https://velog.io/@jahappy/Java-Stream-Collectors.toMap%EC%97%90%EC%84%9C-Duplicate-key-%EC%98%88%EC%99%B8%EA%B0%80-%EB%82%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B2%95"]
 ---
 

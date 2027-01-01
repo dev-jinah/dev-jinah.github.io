@@ -3,7 +3,6 @@ title: "Java에서 C를 불러야 했을 때: JNI 활용기"
 description: "regcomp()를 쓰기 위해 JNI를 도입한 이유와 지금이라면 더 고민했을 점."
 category: java-spring
 date: 2026-01-18
-koOnly: true
 origin: ["https://velog.io/@jahappy/JAVA%EC%97%90%EC%84%9C-C%EC%9D%98-%EC%84%B1%EB%8A%A5%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%A0-%EB%95%8C-JNI-%ED%99%9C%EC%9A%A9%EA%B8%B0"]
 ---
 

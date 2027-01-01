@@ -3,7 +3,6 @@ title: "Spring Boot에서 Redisson으로 분산 락 구현하기"
 description: "Pub/Sub 기반 락과 트랜잭션 커밋 순서까지 챙긴 구현."
 category: java-spring
 date: 2026-01-21
-koOnly: true
 origin: ["https://velog.io/@jahappy/Spring-Boot%EC%97%90%EC%84%9C-Redisson%EC%9C%BC%EB%A1%9C-%EB%B6%84%EC%82%B0-%EB%9D%BD-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0"]
 ---
 

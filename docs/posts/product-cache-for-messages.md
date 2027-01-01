@@ -3,7 +3,6 @@ title: "개인화 메시지 발송에서 상품 조회 중복을 줄인 캐싱 �
 description: "같은 상품을 고객마다 다시 조회하던 구조를 발송 단위 캐시로 바꿨다."
 category: batch-messaging
 date: 2026-01-27
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EA%B0%9C%EC%9D%B8%ED%99%94-%EB%A9%94%EC%8B%9C%EC%A7%80-%EB%B0%9C%EC%86%A1%EC%97%90%EC%84%9C-%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C-%EC%A4%91%EB%B3%B5%EC%9D%84-%EC%A4%84%EC%9D%B8-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5"]
 ---
 

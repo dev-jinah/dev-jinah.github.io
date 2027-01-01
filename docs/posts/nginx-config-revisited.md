@@ -3,7 +3,6 @@ title: "Nginx 기본 설정 다시 보기: 단순 서버에서 리버스 프록�
 description: "2022년에 정리한 설정을 왜 그렇게 쓰는지 중심으로 다시 썼다."
 category: infra
 date: 2026-02-02
-koOnly: true
 origin: ["https://velog.io/@jahappy/Nginx-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95%EC%9D%98-%EC%9E%AC%EA%B5%AC%EC%84%B1-%EB%8B%A8%EC%88%9C-%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EA%B3%A0%EC%84%B1%EB%8A%A5-%ED%94%84%EB%A1%9D%EC%8B%9C%EB%A1%9C"]
 ---
 

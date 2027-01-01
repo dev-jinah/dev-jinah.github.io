@@ -3,7 +3,6 @@ title: "MyBatis에서 update 했는데 select 결과가 안 바뀌는 이유"
 description: "SqlSession 로컬 캐시 때문에 이전 값이 조회된 문제와 flushCache를 고른 이유."
 category: java-spring
 date: 2026-03-13
-koOnly: true
 origin: ["https://velog.io/@jahappy/MyBatis%EC%97%90%EC%84%9C-update-%ED%96%88%EB%8A%94%EB%8D%B0-select-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EC%95%88-%EB%B0%94%EB%80%8C%EB%8A%94-%EC%9D%B4%EC%9C%A0-Local-Cache-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0"]
 ---
 

@@ -3,7 +3,6 @@ title: "prod로 실행했는데 local로 잡힌다? 원인 7가지"
 description: "Spring Boot 프로파일이 적용되지 않을 때 확인할 것을 자주 겪은 순서로 정리했다."
 category: java-spring
 date: 2026-02-25
-koOnly: true
 origin: ["https://velog.io/@jahappy/Spring-Boot-prod%EB%A1%9C-%EC%8B%A4%ED%96%89%ED%96%88%EB%8A%94%EB%8D%B0-local%EB%A1%9C-%EC%9E%A1%ED%9E%8C%EB%8B%A4-%EC%9A%B4%EC%98%81%EC%97%90%EC%84%9C-%EC%A7%84%EC%A7%9C-%EB%A7%8E%EC%9D%B4-%ED%84%B0%EC%A7%80%EB%8A%94-%EC%9B%90%EC%9D%B8-TOP-7"]
 ---
 

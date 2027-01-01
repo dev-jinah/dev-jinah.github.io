@@ -3,7 +3,6 @@ title: "개발자를 위한 웹 스크립트 삽입과 제작"
 description: "async와 defer의 차이부터 GTM, 직접 만드는 스크립트의 설계까지."
 category: frontend
 date: 2026-01-23
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%9B%B9-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%82%BD%EC%9E%85-%EB%B0%8F-%EC%A0%9C%EC%9E%91-%EA%B8%B0%EC%88%A0-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC"]
 ---
 

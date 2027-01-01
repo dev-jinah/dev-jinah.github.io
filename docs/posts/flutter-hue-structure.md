@@ -3,7 +3,6 @@ title: "Flutter 구조 설계와 감정의 시각화 (Provider & Theme)"
 description: "감정을 색으로 기록하는 앱 Hue의 폴더 구조, 테마, 상태 관리를 정한 과정."
 category: frontend
 date: 2026-01-23
-koOnly: true
 origin: ["https://velog.io/@jahappy/Flutter-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84%EC%99%80-%EA%B0%90%EC%A0%95%EC%9D%98-%EC%8B%9C%EA%B0%81%ED%99%94-Provider-Theme"]
 ---
 

@@ -3,7 +3,6 @@ title: "눈에 보이지 않는 공백: NBSP 이슈 해결기 (Vue.js와 Java)"
 description: "공백처럼 보이는데 trim()으로 지워지지 않는 문자를 양쪽에서 정리했다."
 category: frontend
 date: 2026-01-15
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EB%88%88%EC%97%90-%EB%B3%B4%EC%9D%B4%EC%A7%80-%EC%95%8A%EB%8A%94-%EA%B3%B5%EB%B0%B1%EC%9D%98-%EC%8A%B5%EA%B2%A9-NBSP-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0%EA%B8%B0-Vue.js-Java"]
 ---
 

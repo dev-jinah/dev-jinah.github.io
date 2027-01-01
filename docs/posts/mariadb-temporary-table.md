@@ -3,7 +3,6 @@ title: "대량 데이터 처리의 복병: MariaDB 임시 테이블 최적화"
 description: "임시 테이블이 디스크로 넘어가며 느려진 배치를 확인하고 조정한 방법."
 category: database
 date: 2026-01-16
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EB%8C%80%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B2%98%EB%A6%AC%EC%9D%98-%EB%B3%B5%EB%B3%91-MariaDB-%EC%9E%84%EC%8B%9C-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%B5%9C%EC%A0%81%ED%99%94"]
 ---
 

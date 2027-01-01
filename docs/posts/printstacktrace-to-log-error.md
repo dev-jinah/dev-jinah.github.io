@@ -3,7 +3,6 @@ title: "printStackTrace()를 log.error()로 전면 교체한 이유"
 description: "예외를 표준 에러로 흘려보내지 않고 로그로 남겨야 하는 네 가지 이유."
 category: java-spring
 date: 2026-03-12
-koOnly: true
 origin: ["https://velog.io/@jahappy/Retrospective-printStackTrace%EB%A5%BC-log.error%EB%A1%9C-%EC%A0%84%EB%A9%B4-%EA%B5%90%EC%B2%B4%ED%95%9C-%EC%9D%B4%EC%9C%A0"]
 ---
 

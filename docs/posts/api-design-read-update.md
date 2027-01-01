@@ -3,7 +3,6 @@ title: "API 설계: 단순한 CRUD에 의도를 담는 법"
 description: "조회와 수정 API를 설계하며 확인하는 질문들."
 category: java-spring
 date: 2026-01-14
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%A2%8B%EC%9D%80-API-%EC%84%A4%EA%B3%84%EC%9D%98-%ED%95%9C-%EB%81%97-%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%88%98%EC%A0%95%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%83%81"]
 ---
 

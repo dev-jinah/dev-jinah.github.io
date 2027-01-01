@@ -3,7 +3,6 @@ title: "확장자 없는 이미지 URL 처리하기"
 description: "URL, Content-Type, 매직 바이트 순서로 이미지 포맷을 판별한 방법."
 category: java-spring
 date: 2026-01-29
-koOnly: true
 origin: ["https://velog.io/@jahappy/%ED%99%95%EC%9E%A5%EC%9E%90-%EC%97%86%EB%8A%94-%EC%9D%B4%EB%AF%B8%EC%A7%80-URL-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0"]
 ---
 

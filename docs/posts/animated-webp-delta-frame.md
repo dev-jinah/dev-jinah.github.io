@@ -3,7 +3,6 @@ title: "애니메이션 WebP를 JPG로 변환할 때 깨짐 해결 (Delta Frame 
 description: "변경된 부분만 담긴 프레임을 캔버스에 차례로 쌓아 온전한 장면을 만들었다."
 category: java-spring
 date: 2026-01-22
-koOnly: true
 origin: ["https://velog.io/@jahappy/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-WebP%EB%A5%BC-JPG%EB%A1%9C-%EB%B3%80%ED%99%98-%EC%8B%9C-%EA%B9%A8%EC%A7%90-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0-Delta-Frame-%ED%95%A9%EC%84%B1"]
 ---
 
