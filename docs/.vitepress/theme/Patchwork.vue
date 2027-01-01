@@ -38,8 +38,8 @@ const move = (e, i) => {
   links.value[stop.value].focus()
 }
 const t = computed(() => en.value
-  ? { label: 'Every post, by year', hint: 'Each piece is one post. Choose one to read it.', topics: 'Show one topic', posts: 'posts' }
-  : { label: '해마다 남긴 글', hint: '조각 하나가 글 한 편입니다. 골라서 읽어 보세요.', topics: '주제 하나만 보기', posts: '편' })
+  ? { label: 'Every post, by year', hint: 'Each piece is one post. Choose one to read it.', topics: 'Show one topic', all: 'All' }
+  : { label: '해마다 남긴 글', hint: '조각 하나가 글 한 편입니다. 골라서 읽어 보세요.', topics: '주제 하나만 보기', all: '전체' })
 </script>
 
 <template>
@@ -52,7 +52,7 @@ const t = computed(() => en.value
         @mouseenter="now = p" @focus="now = p; stop = i" @keydown="move($event, i)"
       />
     </div>
-    <ol class="years wide"><li v-for="s in wide.strips" :key="s.year" :style="{ width: s.len + '%' }"><b>{{ s.year }}</b><span>{{ s.count }}{{ en ? '' : t.posts }}</span></li></ol>
+    <ol class="years wide"><li v-for="s in wide.strips" :key="s.year" :style="{ width: s.len + '%' }"><b>{{ s.year }}</b></li></ol>
     <ol class="years tall" aria-hidden="true"><li v-for="s in tall.strips" :key="s.year" :style="{ height: s.len + '%' }"><b>{{ s.year }}</b></li></ol>
     <div class="wrap under">
       <p class="now" :class="now && 'c-' + now.category">
@@ -60,6 +60,7 @@ const t = computed(() => en.value
         <template v-else>{{ t.hint }}</template>
       </p>
       <div class="topics" role="group" :aria-label="t.topics">
+        <button class="any" :aria-pressed="!topic" @click="topic = ''">{{ t.all }} <span>{{ posts.length }}</span></button>
         <button v-for="x in topics" :key="x.id" :class="'c-' + x.id" :aria-pressed="topic === x.id" @click="topic = topic === x.id ? '' : x.id"><i />{{ x.name }} <span>{{ x.count }}</span></button>
       </div>
     </div>

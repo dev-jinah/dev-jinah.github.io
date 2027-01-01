@@ -45,7 +45,7 @@ export const patchwork = (posts, width, height, tall = false) => {
     for (const r of squarify(own, ...box)) {
       pieces.push({ url: r.p.url, x: (r.x / width) * 100, y: (r.y / height) * 100, w: (r.w / width) * 100, h: (r.h / height) * 100 })
     }
-    strips.push({ year, count: own.length, at: (at / long) * 100, len: (len / long) * 100 })
+    strips.push({ year, len: (len / long) * 100 })
     at += len
   })
   return { strips, pieces }

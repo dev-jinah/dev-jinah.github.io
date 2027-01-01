@@ -53,7 +53,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--vp-c-brand-1); 
 .years { display: flex; list-style: none; margin: 0; padding: 0; }
 .years.wide { padding-top: 8px; }
 .years.wide li { padding-left: 6px; line-height: 1.35; font-variant-numeric: tabular-nums; min-width: 0; }
-.years b { display: block; font-size: 15px; font-weight: 650; color: var(--ink); } .years span { font-size: 13px; color: var(--vp-c-text-2); }
+.years b { display: block; font-size: 15px; font-weight: 650; color: var(--ink); }
 .years.tall { display: none; }
 .under { padding-top: 26px; }
 .now { min-height: 62px; margin: 0; font-size: 17px; line-height: 1.6; color: var(--vp-c-text-2); }
