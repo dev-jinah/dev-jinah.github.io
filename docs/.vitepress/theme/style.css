@@ -15,11 +15,12 @@
 .hero .sub { display: inline-block; padding: 12px 18px; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .hero figure { margin: 0; }
 .hero figcaption { font-weight: 650; margin-bottom: 14px; }
-.bar { display: grid; grid-template-columns: 52px minmax(0, 1fr); padding: 9px 0; align-items: start; }
-.bar b { line-height: 34px; font-variant-numeric: tabular-nums; }
-.bar i { display: block; min-width: 42px; height: 34px; line-height: 34px; padding: 0 10px; background: var(--field-soft); color: #0a3d36; font-style: normal; font-weight: 700; border-radius: 3px; }
+.bar { display: grid; grid-template-columns: 52px minmax(0, 1fr); padding: 5px 0; align-items: center; }
+.bar span { display: grid; grid-template-columns: minmax(0, 1fr) 176px; gap: 12px; align-items: center; }
+.bar b { line-height: 28px; font-variant-numeric: tabular-nums; }
+.bar i { display: block; min-width: 42px; height: 28px; line-height: 28px; padding: 0 10px; background: var(--field-soft); color: #0a3d36; font-style: normal; font-weight: 700; border-radius: 3px; }
 .bar:last-child i { background: var(--spot); color: #3b1205; }
-.bar em { display: block; font-style: normal; font-size: 14px; color: var(--field-soft); margin-top: 3px; }
+.bar em { display: block; font-style: normal; font-size: 14px; line-height: 1.35; color: var(--field-soft); }
 .recent { padding-top: 56px; padding-bottom: 80px; }
 .recent h2 { font-size: 26px; font-weight: 700; }
 .posts { list-style: none; margin: 18px 0 0 !important; padding: 0 !important; }
@@ -34,6 +35,6 @@
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
 .chips button { padding: 9px 15px; border: 1px solid var(--vp-c-divider); border-radius: 6px; font-size: 15px; }
 .chips button[aria-pressed='true'] { background: var(--vp-c-brand-3); border-color: var(--vp-c-brand-3); color: #fff; }
-@media (max-width: 800px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 44px; padding-bottom: 48px; } }
+@media (max-width: 800px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 44px; padding-bottom: 48px; } .bar span { grid-template-columns: minmax(0, 1fr) 138px; gap: 10px; } .bar em { font-size: 13px; } }
 .recent .all { border-top: 1px solid var(--vp-c-divider); padding-top: 22px; } .recent .all a { color: var(--vp-c-brand-1); font-weight: 650; }
 .vp-doc .posts li, .posts li { list-style: none; } .vp-doc .posts li::marker { content: ''; }
