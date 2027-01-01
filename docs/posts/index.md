@@ -4,4 +4,4 @@ aside: false
 ---
 # 글
 
-<PostList filter />
+<PostList />

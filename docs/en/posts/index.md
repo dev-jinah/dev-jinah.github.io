@@ -4,4 +4,4 @@ aside: false
 ---
 # Posts
 
-<PostList filter />
+<PostList />
