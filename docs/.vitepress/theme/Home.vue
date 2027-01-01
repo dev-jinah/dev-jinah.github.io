@@ -6,7 +6,7 @@ import { data } from './posts.data.mjs'
 import { nameOf } from './categories.mjs'
 
 // 첫 화면에 먼저 보여 줄 글. 첫 번째 글은 크게 나온다
-const picks = ['connection-pool-size', 'imports-safe-to-repeat', 'readable-codes', 'jobs-that-block-the-scheduler', 'mariadb-deadlock-in-batch', 'postmessage-event-filtering', 'one-blocking-line']
+const picks = ['connection-pool-size', 'tests-with-a-real-database', 'login-session-in-vue', 'expand-and-contract', 'imports-safe-to-repeat', 'securing-my-first-shop', 'one-blocking-line']
 
 const { lang } = useData()
 const en = computed(() => lang.value.startsWith('en'))
